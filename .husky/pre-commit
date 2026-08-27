@@ -1,0 +1,2 @@
+# This command creates the pre-commit file and adds the content below:
+npx husky add .husky/pre-commit "npm run lint:check"
